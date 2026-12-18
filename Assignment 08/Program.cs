@@ -34,11 +34,11 @@
 
             ITrackable[] trackables = { standar, express, international };
             foreach (ITrackable t in trackables)
-            Console.WriteLine(t.GetTrackingStatus());
+            Console.WriteLine($"Tracking Status: {t.GetTrackingStatus()}");
 
             IInsurable[] insurables = { standar, express, international };
             foreach (IInsurable i in insurables)
-           Console.WriteLine(i.CalculateInsurance());
+           Console.WriteLine($"Insurance Cost: {i.CalculateInsurance():0.##} EGP");
             #endregion
         }
     }
