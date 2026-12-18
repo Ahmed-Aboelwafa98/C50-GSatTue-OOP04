@@ -4,9 +4,9 @@ using System.Text;
 
 namespace Assignment_08
 {
-    internal class standerdShipment : Shipment, ITrackable, IInsurable
+    internal class standardShipment : Shipment, ITrackable, IInsurable
     {
-        public standerdShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination) : base(trackingCode, description, weight, deliveryFee, destination)
+        public standardShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination) : base(trackingCode, description, weight, deliveryFee, destination)
         {
         }
 
@@ -21,7 +21,7 @@ namespace Assignment_08
 
         public override void PrintShipment()
         {
-            Console.WriteLine("Standerd Shipment");
+            Console.WriteLine("Standard Shipment");
             Console.WriteLine($"Tracking Code : {TrackingCode}");
             Console.WriteLine($"Description : {Description}");
             Console.WriteLine($"Weight : {Weight}");

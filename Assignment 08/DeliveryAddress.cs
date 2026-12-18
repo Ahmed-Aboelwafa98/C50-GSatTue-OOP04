@@ -6,5 +6,28 @@ namespace Assignment_08
 {
     internal class DeliveryAddress
     {
+   
+        
+            public string City;
+            public string Street;
+            public int BuildingNumber;
+
+
+            public DeliveryAddress()
+            {
+
+            }
+            public DeliveryAddress(string city, string street, int buildingNumber)
+            {
+                string City;
+                string Street;
+                int BuildingNumber;
+            }
+
+            public string GetFullAddress()
+            {
+                return $"{BuildingNumber} {Street} {City}";
+            }
+        }
     }
-}
+

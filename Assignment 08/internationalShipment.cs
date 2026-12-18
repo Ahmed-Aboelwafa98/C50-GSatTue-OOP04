@@ -24,7 +24,11 @@ namespace Assignment_08
             Console.WriteLine("International Shipment");
             Console.WriteLine($"Tracking Code : {TrackingCode}");
             Console.WriteLine($"Description : {Description}");
+            Console.WriteLine($"Weight : {Weight}");
+            Console.WriteLine($"Delivery Fee : {DeliveryFee}");
+            Console.WriteLine($"Customs Fee : {CustomsFee}");
             Console.WriteLine($"Estimated Cost: {EstimatedCost:0.##} EGP");
+
         }
     }
 }

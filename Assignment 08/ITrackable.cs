@@ -4,8 +4,9 @@ using System.Text;
 
 namespace Assignment_08
 {
-    internal interface ITrackable
+    internal interface ITrackable 
     {
         string GetTrackingStatus();
-    }
+}
+ 
 }

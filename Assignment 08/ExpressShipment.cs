@@ -21,7 +21,11 @@ namespace Assignment_08
 
         public override void PrintShipment()
         {
-            throw new NotImplementedException();
+            Console.WriteLine("Express Shipment");
+            Console.WriteLine($"Tracking Code : {TrackingCode}");
+            Console.WriteLine($"Description : {Description}");
+            Console.WriteLine($"Weight : {Weight}");
+            Console.WriteLine($"Delivery Fee : {DeliveryFee}");
+            Console.WriteLine($"Estimated Cost: {EstimatedCost:0.##} EGP");
         }
-    }
 }

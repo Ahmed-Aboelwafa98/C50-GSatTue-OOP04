@@ -15,13 +15,12 @@ namespace Assignment_08
         {
             string name = Shipment switch
             {
-                standerdShipment => "standerd Shipment",
+                standardShipment => "standard Shipment",
                 ExpressShipment => "Express Shipment",
                 internationalShipment => "International Shipment",
                 _ => "Shipment"
             };
             Console.WriteLine($"{name} Insurance : {Shipment.CalculateInsurance()} EGP");
-
         }
        }
 }
