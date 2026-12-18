@@ -17,6 +17,10 @@
             //You would choose an interface when you want to define a contract that multiple classes can implement, regardless of their inheritance hierarchy. Interfaces are also useful when you want to achieve multiple inheritance in C#.
             //c) Can a class inherit from multiple abstract classes? Can it implement multiple interfaces?
             //No, a class cannot inherit from multiple abstract classes in C#. However, a class can implement multiple interfaces, allowing it to inherit behavior from multiple sources.
+            #endregion
+            #region Question 03
+
+
 
             #endregion
         }
